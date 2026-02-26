@@ -1,0 +1,177 @@
+{
+  "recentRooms": [
+    {
+      "name": "Hidden Deep Into my Heart",
+      "difficulty": "Easy",
+      "date": "2026-02-22",
+      "points": 20,
+      "category": "Web"
+    },
+    {
+      "name": "Valenfind",
+      "difficulty": "Medium",
+      "date": "2026-02-20",
+      "points": 30,
+      "category": "Web"
+    },
+    {
+      "name": "Packets & Frames",
+      "difficulty": "Easy",
+      "date": "2026-02-18",
+      "points": 10,
+      "category": "Network"
+    },
+    {
+      "name": "Brains",
+      "difficulty": "Easy",
+      "date": "2026-02-15",
+      "points": 20,
+      "category": "Misc"
+    },
+    {
+      "name": "TryHack3M: Bricks Heist",
+      "difficulty": "Easy",
+      "date": "2026-02-12",
+      "points": 30,
+      "category": "Web"
+    },
+    {
+      "name": "OSI Model",
+      "difficulty": "Easy",
+      "date": "2026-02-10",
+      "points": 10,
+      "category": "Network"
+    },
+    {
+      "name": "RootMe",
+      "difficulty": "Easy",
+      "date": "2026-02-08",
+      "points": 25,
+      "category": "Linux"
+    },
+    {
+      "name": "Intro to LAN",
+      "difficulty": "Easy",
+      "date": "2026-02-05",
+      "points": 10,
+      "category": "Network"
+    },
+    {
+      "name": "What is Networking?",
+      "difficulty": "Easy",
+      "date": "2026-02-04",
+      "points": 10,
+      "category": "Network"
+    },
+    {
+      "name": "W1seGuy",
+      "difficulty": "Easy",
+      "date": "2026-02-03",
+      "points": 20,
+      "category": "Web"
+    },
+    {
+      "name": "Lookup",
+      "difficulty": "Easy",
+      "date": "2026-02-02",
+      "points": 25,
+      "category": "Linux"
+    },
+    {
+      "name": "Neighbour",
+      "difficulty": "Easy",
+      "date": "2026-02-01",
+      "points": 15,
+      "category": "Web"
+    },
+    {
+      "name": "Careers in Cyber",
+      "difficulty": "Easy",
+      "date": "2026-01-30",
+      "points": 5,
+      "category": "Security"
+    },
+    {
+      "name": "Defensive Security Intro",
+      "difficulty": "Easy",
+      "date": "2026-01-29",
+      "points": 5,
+      "category": "Security"
+    },
+    {
+      "name": "Offensive Security Intro",
+      "difficulty": "Easy",
+      "date": "2026-01-28",
+      "points": 5,
+      "category": "Security"
+    }
+  ],
+  "categoryProgress": [
+    {
+      "name": "Web",
+      "value": 33,
+      "rooms": 5
+    },
+    {
+      "name": "Network",
+      "value": 27,
+      "rooms": 4
+    },
+    {
+      "name": "Security",
+      "value": 20,
+      "rooms": 3
+    },
+    {
+      "name": "Linux",
+      "value": 13,
+      "rooms": 2
+    },
+    {
+      "name": "Misc",
+      "value": 7,
+      "rooms": 1
+    }
+  ],
+  "monthlyProgress": [
+    {
+      "month": "Sept",
+      "rooms": 0,
+      "points": 0
+    },
+    {
+      "month": "Oct",
+      "rooms": 0,
+      "points": 0
+    },
+    {
+      "month": "Nov",
+      "rooms": 0,
+      "points": 0
+    },
+    {
+      "month": "Déc",
+      "rooms": 0,
+      "points": 0
+    },
+    {
+      "month": "Jan",
+      "rooms": 0,
+      "points": 0
+    },
+    {
+      "month": "Fév",
+      "rooms": 15,
+      "points": 220
+    }
+  ],
+  "notes": {
+    "howToUpdate": "Mettez à jour ce fichier manuellement après chaque room complétée. Les stats (points, rank, streak, badges) sont récupérées automatiquement de l'API THM.",
+    "tips": [
+      "recentRooms: Ajoutez vos 5-10 dernières rooms en haut de la liste",
+      "categoryProgress: 'value' est le % de complétion, 'rooms' est le nombre de rooms faites",
+      "monthlyProgress: Mettez à jour chaque mois avec vos nouvelles stats",
+      "difficulty: Easy, Medium, Hard, Insane"
+    ]
+  }
+}
